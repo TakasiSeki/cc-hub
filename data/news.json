@@ -1,5 +1,184 @@
 [
  {
+  "source": "PR TIMES",
+  "title": "ジェネシス、エージェンティックCXの価値実現を加速するフォワード・デプロイド・エンジニアリングを拡充",
+  "link": "https://prtimes.jp/main/html/rd/p/000000070.000121741.html",
+  "date": "2026-11-22",
+  "keywords": [
+   "CX"
+  ],
+  "fetched": "2026-11-22",
+  "tags": [
+   "AIエージェント",
+   "顧客体験(CX)",
+   "Genesys"
+  ]
+ },
+ {
+  "source": "PR TIMES",
+  "title": "カスハラ対策義務化「カスタマーハラスメント対策セミナー」を開催します！",
+  "link": "https://prtimes.jp/main/html/rd/p/000000168.000162207.html",
+  "date": "2026-11-22",
+  "keywords": [
+   "カスタマーハラスメント",
+   "カスハラ"
+  ],
+  "fetched": "2026-11-22",
+  "tags": [
+   "カスタマーハラスメント",
+   "自治体・行政",
+   "法改正・義務化",
+   "セミナー・イベント"
+  ]
+ },
+ {
+  "source": "PR TIMES",
+  "title": "CDエナジーダイレクトのコンタクトセンターにRecho AI Voice Agent を導入",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vYl9fdUFYZUw4WFFOX2xEVTc0NzhlWEZyWDRMUGRsRVI4WGNjZW5xSTZDbmFwZFU4OXFfdVpSTkc0MnNlaUhjSjBUelRLd1UxSk10dDlsTThEZ3RNYW44RmZrekRTbkpPNGc?oc=5",
+  "date": "2026-11-20",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-22",
+  "tags": []
+ },
+ {
+  "source": "PR TIMES",
+  "title": "コールセンターのAI化はなぜ進まない？従事者とユーザー双方のリアルな評価",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IcWd5N0kzOGRQZXlXT3FBbEZ0Mk9Qa3hLUlVOb2tSV3pSTG9HR0s4SGdkclNwdTJKelN2aUdRNGFPQklnOC1rTnpza2YxYlZJVHhrS0RDSGhDNF9MMjItS0xDVTNGMU5NRUE?oc=5",
+  "date": "2026-11-20",
+  "keywords": [
+   "コールセンター"
+  ],
+  "fetched": "2026-11-22",
+  "tags": []
+ },
+ {
+  "source": "ニュースメディアVOIX",
+  "title": "CDエナジーダイレクトがRecho AI音声エージェントをコンタクトセンターに導入開始",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LSW9vcm1pVEZvRzluWWpka1hHZEVQclBIX0dsUDBzN0ZGWHFmSGx3YlFmV0d4dGFSU093cXVmb2FQTWNBVk9Rc0trRmNEYm1oRXQ0YURUZEhTVHhCVEYzZ1JOZjczQlc2dTZ1Rk1vOTI?oc=5",
+  "date": "2026-11-20",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-22",
+  "tags": []
+ },
+ {
+  "source": "LIGARE（リガーレ）",
+  "title": "アルティウスリンク、人と自然に会話して業務を完結する「AI Voice サービス」を提供開始 コンタクトセンター運営の高度化を推進",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRTENZdXNjdjNuTWptT1hJMkU1UWh6Y1BQelpjWnlFWE90elRuMXdIZ0NMSW5VRGZoVjlpeTByTnlFeUF1c0tYd0ZXUmZOYXlBV196eUtKOUZnMW8?oc=5",
+  "date": "2026-11-19",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-22",
+  "tags": []
+ },
+ {
+  "source": "online.bci.co.jp",
+  "title": "【コンタクトセンター特集】アルティウスリンク、AIコンタクトセンター始動 AIが会話で要件を絞り込んで提案",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wczFmaVBxNmEzSzZFUEZwb0Y0OGhQRExTbU9oZHozV2NySXZTT0NPSmJYMDFBUHluYy1HT20ycU9TQ1EwOGxXNkMzUVVPYlpfZWJuckxTQQ?oc=5",
+  "date": "2026-11-19",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-22",
+  "tags": []
+ },
+ {
+  "source": "online.bci.co.jp",
+  "title": "【コンタクトセンター特集】ジュピターショップチャンネル、”心おどる体験”を提供 電話応対で高い熱量を維持",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81ZlkzY0JLd1VfTE56VzAzUjZuOGRKTTM3NFZFT0RaaXlUaWZ5NmdVdjZXODB6ckllLUVKRExHejlsVHFvNW11cnF3YW9MeGE0Wm9KZjVlaw?oc=5",
+  "date": "2026-11-19",
+  "keywords": [
+   "コンタクトセンター",
+   "電話応対"
+  ],
+  "fetched": "2026-11-22",
+  "tags": []
+ },
+ {
+  "source": "PR TIMES",
+  "title": "アイロビー株式会社、​サイバー攻撃に備える緊急コンタクトセンターのスタンバイサ​ービス「備えあれば憂い無し」を提供開始",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mc2JsQ2VVOTJSMUEyZ0FtQ1RWNTFlcVlzUGp5OXI3ZDNDaGZ0OThOTW0xYUh4STlSdDV0dTZJMWVBWFdFWkxKVi1WYUVEcjNscU9veTlfYnRLZUhua3VpdFU2QVpxdjUzQVE?oc=5",
+  "date": "2026-11-19",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-22",
+  "tags": [
+   "セキュリティ・サイバー攻撃"
+  ]
+ },
+ {
+  "source": "valuepress",
+  "title": "カスハラ対策義務化で問われる「現場の応対力」演技メソッド研修で「クレーム3割減」の声",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WZk1yaTBETmJ4dUs0VHRuZlhRYnBmOFAzbmhMMDdHZnVoaUE1bm1CRFZDang1T2E2emx1ZDJwSnhtMjc2LUsxM190TExJWVczYk9wYWRfcVBMRmM?oc=5",
+  "date": "2026-11-19",
+  "keywords": [
+   "カスハラ"
+  ],
+  "fetched": "2026-11-22",
+  "tags": [
+   "カスタマーハラスメント",
+   "研修・育成",
+   "クレーム・苦情",
+   "法改正・義務化"
+  ]
+ },
+ {
+  "source": "South65",
+  "title": "粗大ごみ受付を24時間自動化する音声AIオペレーター発表",
+  "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPWVdEdzBHQlNXelFoeUlFNGIxMUh6cG9ORURPUk15eE9rTGJ0bEc3Y3p5Mlk2RkFQaVdJTnlxamtBdVptbXdmc0UxT3FxWjNMclZKQ0VadFQzcW1DdFp4NXo2OV8xLVJkYmdqN3dKNENYcFlPM21rajE0RU5Ib0s1REVPdGswV1p0UzR1dmcxd2xzOWYwTllET0dKZDl6T0RDSWZ0MUdTNnh0b1lPcnlkb01lNE9oRG9DQmNIRUxteEMxZU5aSmZBTXEwU25mYlpKS3g1WmNaWk1fOGktVjhobTlKQ0p4OUt4R2RaSE1rU2NkVmFCdlp3aGxibzIySGZ2a2FGTWFvVnItZzNnS0UyN0xseGpoR0NxT2c1MkJqRjhSS3pxN2VGVktGZkdWSDlIWVJ6dVlQWGvSAb4CQVVfeXFMTnRTRV8zQkUzdnRBVmxfT2xrUFFhbnkyME10T0lfQXRaTDg3NkhKVDBicUFaXzVzNVZnOGtTS2ZqbWxVLTJNU05YZkVhakZGRVFjTjI0WURkSVBoeGNyVjV3dFJtdDV4UEkyQS13MElRZElLRjVDa1V4ZnVrTENjT3FmS2Q2eXRMdFk4aUV3bHNRakMzQ2dzQ2pzeFkyUTUxRnVoa3BweWV0amhHT3RzYTdyUkN6bWhMelMwSDZHV2ZtMWdINU9PTXJyakVVdDZuMlo5OU14N25QaHRaYWtDVHhvcHdCWHBHLThabmlpRVBfODVsVDRzbW9wN25jR0NJTGRBSGl1aXpJU1ctaGlxWjE3QmNRSzRpQkdVdGgxUFNTMk4xUlR5MUxhZmx5blI2dlNUVmRmU1lnZ1hFVVpn?oc=5",
+  "date": "2026-11-19",
+  "keywords": [
+   "AIオペレーター"
+  ],
+  "fetched": "2026-11-22",
+  "tags": [
+   "ボイスボット",
+   "夜間・休日対応"
+  ]
+ },
+ {
+  "source": "毎日新聞",
+  "title": "プレスリリース：DHLジャパン、「コンタクトセンター・アワード2026」で「リーダー・オブ・ザ・イヤー」を13年連続受賞（PR TIMES）",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TVWJKTWt5ZFF0b29hMUV3VDNudVVicEg0SThRSy1CRTg4NDdEVHBFUDFxbGJvaFRfcVNQalFZSmdraDFtQTJRSjVCNXRvcWFMcmEzYjlfUUNNQlpvSXlrN3RtMnFpZ3JD?oc=5",
+  "date": "2026-11-18",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-22",
+  "tags": [
+   "セミナー・イベント"
+  ]
+ },
+ {
+  "source": "日本経済新聞",
+  "title": "10月の派遣時給1728円、6カ月連続で最高更新 コールセンターで需要",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54TEdwS3BYdXgzT29odWRuZzdXQWZ6TjB5NHpobUoyRlF2OVJzSnR3Wk80MHd1cHRLcUh6VlZMcFFUUVYzT3NhTTZCVXR3dzMyYUtrMUpVUk4yQk15NXhURWNfOUlYU2N3Q2JkUA?oc=5",
+  "date": "2026-11-18",
+  "keywords": [
+   "コールセンター"
+  ],
+  "fetched": "2026-11-22",
+  "tags": []
+ },
+ {
+  "source": "ニュースメディアVOIX",
+  "title": "鹿屋市、市民課業務にAI電話「Graffer AIオペレーター」を導入し利便性向上を図る",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yaTFPbGtvREpVU3ZRU1d5dDhnSF8wZk1MWnpTSkJPcWlPamI5bk5HQ2F1MERCZnotbWNIS0tPVW1tYXdqTzJVa1dSQWM3Tzg2TUxYMzRVSTdxYjlVTHhORDRFUVNwc2RoR2ZHZ2Zn?oc=5",
+  "date": "2026-11-18",
+  "keywords": [
+   "AIオペレーター"
+  ],
+  "fetched": "2026-11-22",
+  "tags": [
+   "ボイスボット"
+  ]
+ },
+ {
   "source": "valuepress",
   "title": "コンタクトセンター運用モニタリングツール「CenterEye」顧客の声活用プラットフォーム 「見える化エンジン」と連携開始",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0VWc3VVdMN3VGMUJxSGFiMmczbjhPVzZGczUwWmg1c2wxT3gtQWZ6LWlqclRuVFI5MmQ1S2JIZVN0SkFiZUFmSmlOaUtKQkg0QklFRnp0VndnZ1E?oc=5",
@@ -102,6 +281,30 @@
    "スーパーバイザー",
    "日本コンタクトセンター協会(CCAJ)"
   ]
+ },
+ {
+  "source": "online.bci.co.jp",
+  "title": "【コンタクトセンター特集】トランスコスモス 常務執行役員 金田浩充氏、「増収継続、今期1Q7.1％増」",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5TU5YSG5LUGNlQkhTUVU4VnNWNGZmOU8yRmxOb3F3OXExeGtsTUhFTG1peGZ2bTdGNUsxR1lxWlE0ek5WM0hTX1RMeVZvbWtfLVpnOWpvbw?oc=5",
+  "date": "2026-11-13",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-22",
+  "tags": [
+   "トランスコスモス"
+  ]
+ },
+ {
+  "source": "CAMPFIRE (キャンプファイヤー)",
+  "title": "高松市にITコンタクトセンターを作り地元に人材と雇用を生む",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43Z2Nmc3JPUE9xdnVQWmVGSkN5V0NVQzl6VnloY2RyMTJZb09rNkxaR0VjNGhFczdFUXRlMWFyWngxczBFeHNPdHZ1VTVEQ3BzbU5R?oc=5",
+  "date": "2026-11-13",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-22",
+  "tags": []
  },
  {
   "source": "クラウド Watch",
@@ -285,6 +488,20 @@
   "fetched": "2026-11-17",
   "tags": [
    "ボイスボット"
+  ]
+ },
+ {
+  "source": "PR TIMES",
+  "title": "小規模コンタクトセンター向けAI音声認識ソリューション「AmiVoice CommSuite Lite」を提供開始",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3RzZ1WXBTR3poSXlTTWhGNDl2M2l4azU4RVV2dkhmS1lHVGFzVE5BYnVqai04eEJsd1dqVEZ0QS04RlF1WEtYT05EM3FGb0tMamdOTWkwVEpieVh6RS1NeFhNeS1LUUctS2c?oc=5",
+  "date": "2026-11-11",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-22",
+  "tags": [
+   "音声認識・文字起こし",
+   "アドバンスト・メディア"
   ]
  },
  {
