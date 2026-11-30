@@ -1,6 +1,225 @@
 [
  {
   "source": "PR TIMES",
+  "title": "営業時間外の電話にも、飲食店のAIが応対して予約まで受付。デバイスエージェンシー（AdvaNceD IoT）が「飲食店のAI電話＋予約受付」を提供開始、電話応対の基本料0円（通話は従量課金）から",
+  "link": "https://prtimes.jp/main/html/rd/p/000000224.000058452.html",
+  "date": "2026-11-30",
+  "keywords": [
+   "電話応対"
+  ],
+  "fetched": "2026-11-30",
+  "tags": []
+ },
+ {
+  "source": "EnterpriseZine",
+  "title": "【30分でわかる】2027年のコンタクトセンター動向予測 AIエージェントは？システム連携は？",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uMUg1NlZNemhOM0g3V0NVeXJFR18xWDloUmVSS2hWdHkzMW1lYjk0U0U0dVZUdEd1djNKRFRSem5jRFZYeVVHTG9qc2M3dUhJOU5MWTJn?oc=5",
+  "date": "2026-11-30",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "AIエージェント"
+  ]
+ },
+ {
+  "source": "Vietnam.vn",
+  "title": "VietinBankは、「2026年ベトナム最優秀デジタル変革カスタマーサービスセンター」賞を受賞し、その地位を確固たるものにしました。",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdUFoeEt2cUNOMnFaa1ZTdlVNT1cwd24ydXJpYzhJWE9mck95bkZnZGRENUUxYjRXTzFCbUVwRUg4Vk5sdXMyeUFNWnIxV2ZOZnVmOFJMQ0NjYmFzMTZlamRFenJaUEFuNUJ1Nm41V0RoQXJTLWw2NURubFZmcHg1RzM3X0J0TlNCT29VWnlZdS1OalI2RFhHSXJ4TnRBNktiem5ZcHlmeHFhYnhwbEdmc3pKekJKa2l3VFZKazlxajZXOXhkc3JWYVg1alRyU2U5REE?oc=5",
+  "date": "2026-11-30",
+  "keywords": [
+   "カスタマーサービス"
+  ],
+  "fetched": "2026-11-30",
+  "tags": []
+ },
+ {
+  "source": "毎日新聞",
+  "title": "プレスリリース：ICVコンサルティング、情報漏洩時の「緊急コールセンター」を2026年11月より立ち上げ（PR TIMES）",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wc3VHcE5KRVpsV3lIdXdQaHY3bTQ4Ni1HVy1vWU43ZlNvMy1NLUtZeGlUUUpIdU1NSlhqYUhCRUVZRk03WDZyM1NTS1c2M1NhY2FRRDVUMlotYy1pbU9LbS1TS190MnFs?oc=5",
+  "date": "2026-11-30",
+  "keywords": [
+   "コールセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "個人情報・漏えい"
+  ]
+ },
+ {
+  "source": "通販通信ECMO",
+  "title": "ベルーナ、「電話応対コンクール全国大会」でカスタマーサービスの柳川氏が優勝",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4eGJBcTdHaHNwOGFrQWpkQ29nWWtpQ0J4UWdSN1NJOWM4VzZPdzRmcEJtSlJ6Ui1uZjZGR2NKUGdHd0NGcEU0UWJEWlplWjdtb0Etb2dB?oc=5",
+  "date": "2026-11-30",
+  "keywords": [
+   "カスタマーサービス",
+   "電話応対"
+  ],
+  "fetched": "2026-11-30",
+  "tags": []
+ },
+ {
+  "source": "PR TIMES",
+  "title": "ビーウィズ、「通販AIオペレーター×BPOサービス」のホワイトペーパーを公開",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JRWlvY2M3c21zaWpmaGZKM0JhQmExVFZQRG9aME1LZ3BYOVliRXFTR0xnNVVqU296VkM5NmozWVhnRmh0TTBTbFFaSThOYVZ0VEZLSkZnMnRRUExvNnU5c1pnZExLNFQ4bFE?oc=5",
+  "date": "2026-11-27",
+  "keywords": [
+   "AIオペレーター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "ボイスボット",
+   "BPO・アウトソーシング",
+   "通信販売"
+  ]
+ },
+ {
+  "source": "PR TIMES",
+  "title": "大阪府寝屋川市、市独自の物価高騰支援「お年玉券」のお問い合わせに「Graffer Call」自動音声応答（IVR）を導入",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KMFJtMTc0dE5NR1ZSb01vZTItSjRqU1h6Y2xlMk1GZTFUbUN1WXctT2xTZVZ1cUktU1R4bVFxWkIwOF9iaEhHd055emh6amRTamZYWi11cGN3OXZrSUJKNHJHS2piSmZYd2c?oc=5",
+  "date": "2026-11-27",
+  "keywords": [
+   "IVR"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "IVR"
+  ]
+ },
+ {
+  "source": "ITmedia",
+  "title": "「AI検索に電話番号が……」鳴りやまぬコールセンター　バッファローは壊れた「顧客導線」をどう改善した？",
+  "link": "https://www.itmedia.co.jp/business/articles/2611/26/news015.html",
+  "date": "2026-11-26",
+  "keywords": [],
+  "fetched": "2026-11-30",
+  "tags": [
+   "ナレッジ・FAQ"
+  ]
+ },
+ {
+  "source": "琉球新報デジタル",
+  "title": "トランスコスモス、新拠点に1500人所属 コンタクトセンターとマーケティング融合 沖縄",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rMjluTng0UHJiallQaTQ1TFVzbno3VkhiaF9tamQxWmVfUHRjdGpmV3ZJT1VTZmdwUVhTQkxQcVBWTTF3clhtV3AtTE9SZDZfZG9SYW1Jak1sRzV4VVpVYmRR?oc=5",
+  "date": "2026-11-26",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "トランスコスモス"
+  ]
+ },
+ {
+  "source": "宮崎日日新聞",
+  "title": "コンタクトセンターのKBI、受託した設備監視業務に 自動電話通知サービス「急コール」を導入",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YVU1FVklsWHFva2ZKcUxXcjU1dHlCSzdYU3pJUGxtcUIwZGdVWjJjUnI1WEtubjZwaHF5a3E3N3Zpa203RnNLekVaeWxwd1JsMVdMNmozZDJ4YjAwbnNTcVU1MFp2eWdfNHlqUEFoNGlhZw?oc=5",
+  "date": "2026-11-26",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": []
+ },
+ {
+  "source": "沖縄タイムス社",
+  "title": "写真：コンタクトセンターのKBI、受託した設備監視業務に 自動電話通知サービス「急コール」を導入",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5Z3pnSDUzdXFPODV5TnAwUGloQkpvMEJubWdVX25OWm5ReDYzenFRaU9jcWZxWGg2VWFnc0JuY3l3YzhDaktDTjJubEl6aE5ZMHFrZktpWHRsQmwwX2o2SVpNWTdRZw?oc=5",
+  "date": "2026-11-26",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": []
+ },
+ {
+  "source": "PR TIMES",
+  "title": "メディアリンク、コンタクトセンターの未来を議論する「CC AI ROADMAP 2027」への登壇が決定！",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55czhOY1UzaGtycUVNUEFWTk1nQXM1WGEyS0NxZXFBWG9NTFo0aElSM1JnSERtblZQZUh5XzFlWjB0RlI2ZV9xX0VzUlhsUXk2N0xFcE1Ya3ZJWHV3NWxWMzFmc2dGVGpOMnc?oc=5",
+  "date": "2026-11-26",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": []
+ },
+ {
+  "source": "PR TIMES",
+  "title": "「質問されてから探すAI」から「次の質問を先読みするAI」へ―「chai+」 AIボイスボット、応答高速化技術で特許取得",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rWG83RGFQRTRLTVJ5b2E0MndkNkl0NWJmck5qNzhuQzRIRVQ1cU1VZ1VPanBMX3h6dWkyZzZNMVlkdkhkTzNEaXdyazBoVkxQVmNtU1FkYjR4OWx6ODR6UXRQRThZWk5BZ2c?oc=5",
+  "date": "2026-11-26",
+  "keywords": [
+   "ボイスボット"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "ボイスボット"
+  ]
+ },
+ {
+  "source": "共同通信PRワイヤー",
+  "title": "【スクロール360】AI活用と人的ホスピタリティを融合した「顧客満足・売上貢献型コンタクトセンターソリューション」を12月1日より本格展開",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2aDdCc29Mc041NVJUQW52ZDFYS1ZyTHo5bHZmbFZJVWg5YjMtNTMycjZUcVlBekhBV2t0OEJfa0REa1hkRFI0bmYtSER0QTAxbWtFWUlBcWtpaWs?oc=5",
+  "date": "2026-11-25",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": []
+ },
+ {
+  "source": "online.bci.co.jp",
+  "title": "【コンタクトセンター特集】アイ・エヌ・ジー・ドットコム、AIとラジオ・紙で集客 AIは内製化企業に最適",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aU2JoQS1LT0paMVdTSm9Obm45YnhZM0hrdFlVMFdzZ1ZPMkkxLThQYkRYVEpUMEdfSVdNUk56SXR6aGFUV1RaZDFyUDlfMVRGNWFldEVsYw?oc=5",
+  "date": "2026-11-25",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": []
+ },
+ {
+  "source": "PR TIMES",
+  "title": "誰でも簡単に、自社専用のAIコールセンターを。Rabona AI、資料を入れて質問に答えるだけで電話の受付をAIに任せられる新機能を提供開始",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwWlRITGxFWmcydTdiNURacGdjRDg0cW1nSjBpZFdMakdwcXJQT3U3aDdnM2V6S2RyOHVXVW93dy0wMTNQRXJfdXZuU1Z0YmZhSVN3MFFsM3ZBUld5Z1dBcWlucEIzTjd3MlE?oc=5",
+  "date": "2026-11-25",
+  "keywords": [
+   "コールセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": []
+ },
+ {
+  "source": "online.bci.co.jp",
+  "title": "【コンタクトセンター特集】八代目儀兵衛、AIエージェントを検証 独自設計で365日24時間対応視野に",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15RjFIWExhbzM2MWZ2Nm82QnJWbXJBeUtma1JGWlpZYm1wOWFWUXRPdkVqMVpXS2hLWW12d3BfOHBVYXg5OHhvQkJsSlBsUDBLSWpZUENEVQ?oc=5",
+  "date": "2026-11-24",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "夜間・休日対応",
+   "AIエージェント"
+  ]
+ },
+ {
+  "source": "online.bci.co.jp",
+  "title": "コンタクトセンター特集 】ハルメク・ビジネスソリューションズ 山口泰宜代表取締役社長、「生成AIのVOC分析本格始動、効率化と情緒的価値を両立",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtSnpfZE1TZGpuVkc3OVhVVnM5OUt2U3FjN1AzaEVVRjdaZC00c0ZWZ0RKcklROHU4cGFlUi1RMzJBLUFEbFNyQmsyd2xEN09BcGZFRUhMUQ?oc=5",
+  "date": "2026-11-24",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "生成AI・オペレーター支援",
+   "VoC(顧客の声)"
+  ]
+ },
+ {
+  "source": "PR TIMES",
   "title": "ジェネシス、エージェンティックCXの価値実現を加速するフォワード・デプロイド・エンジニアリングを拡充",
   "link": "https://prtimes.jp/main/html/rd/p/000000070.000121741.html",
   "date": "2026-11-22",
@@ -62,6 +281,17 @@
    "コンタクトセンター"
   ],
   "fetched": "2026-11-22",
+  "tags": []
+ },
+ {
+  "source": "Helpfeel Inc.",
+  "title": "コールセンタージャパンにて、マルコメにおける「Helpfeel」活用事例が掲載されました",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16Q1FSekZwOXhucm5yQzJ2SWJhUmJ0UEY4aFRHWUdjOEl1aEMtdEhGTjlMeWthNDdjNFZXOUd4T0xWbVZJREhFMUdTeFg2RjFSQlhpUTYzbUo?oc=5",
+  "date": "2026-11-19",
+  "keywords": [
+   "コールセンター"
+  ],
+  "fetched": "2026-11-30",
   "tags": []
  },
  {
@@ -139,6 +369,43 @@
   "tags": [
    "ボイスボット",
    "夜間・休日対応"
+  ]
+ },
+ {
+  "source": "PR TIMES",
+  "title": "DHLジャパン、「コンタクトセンター・アワード2026」で「リーダー・オブ・ザ・イヤー」を13年連続受賞",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02Vjd3SG1sTEt6VG5TZ3E5czNubXdJc2lxMlpiMFBhVnJVMVdyYmdGUmY3SmlONHhsNzlfcm1GMlp4WEpGT215MHlUMkYtNVl2YU51a0V3THlrTlo1YlZ6ME0wQnZWamVHaFE?oc=5",
+  "date": "2026-11-18",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "セミナー・イベント"
+  ]
+ },
+ {
+  "source": "PR TIMES",
+  "title": "テレコメディアが都営三田線 西台駅近くに「ご近所コールセンター®」を新設 育児・介護・ブランク層の “職住近接” な就労を支援",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hdXRHU1BlclhEOE43YVBnMmk2ZTN2YVBuWTM0eVh4RUV1SlJzdHFGMUJLYXRmaE40MGpUMGVpcmdyOWJ1X0lBdGN0dkFyVWEyQzVmSUJFY3VkT3Z2T1J4R0h0NHp0RjFycGc?oc=5",
+  "date": "2026-11-18",
+  "keywords": [
+   "コールセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": []
+ },
+ {
+  "source": "ログミーFinance",
+  "title": "バーチャレクスHD、コールセンターのAI導入支援と自社製品が牽引 上期営業利益は前年同期比で約2.1倍",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xdHhzVVZDeUVmOGEwWHB6YzVWdVUyLXdtUkN0TkJHRmpYaE5Bc0lwbXdfbFJlSXAzaUJPV1RaSEpKY2ZQcTM2SmZKanA0SzJyYlE?oc=5",
+  "date": "2026-11-18",
+  "keywords": [
+   "コールセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "AI導入の失敗"
   ]
  },
  {
@@ -381,6 +648,30 @@
   ]
  },
  {
+  "source": "株式会社インプレス",
+  "title": "AIと人が連携し電話応対業務を効率化する「AI Voice サービス」",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xV1ZVcTAtcGZsRHNmNS1GcEU5S2lqWkg4emdaX2h1ZGg2a0I4Mk1acmVMLXhKOGM3eFdjcXBaYnRYaElOMVJnRDk3Q1l6aFk5Rm5QZXVUa2MxSzZFbUZPMHZ3Zw?oc=5",
+  "date": "2026-11-12",
+  "keywords": [
+   "電話応対"
+  ],
+  "fetched": "2026-11-30",
+  "tags": []
+ },
+ {
+  "source": "マイナビニュース",
+  "title": "LINE WORKSと三通テレコムサービスが協業、AI電話応対を定額制で提供",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tUk1OTU1xMGk1b1pqT3RoQlJMYUZmRjQ1NXNNdDdzdHRibFZMcGtJdzZMbWVUbllUZDlGSW5qWkd5bzZxZldUMlpXcnNZS0tRSG03NmZpaldXSDhqV3lSWlY0LXF6WVF2?oc=5",
+  "date": "2026-11-12",
+  "keywords": [
+   "電話応対"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "SMS・LINE"
+  ]
+ },
+ {
   "source": "電波タイムズ",
   "title": "アルティウスリンク、AI電話応対サービスを提供開始",
   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GbE51T3FRZmdTXzVFTUNZUHYzdXRLZkN0YVA1OElWMHRoc2VGcTh0c1NMNldMN3M4YkNKQThlQmc1NTNZeGt4bWZpTE9KYnp5VWNiRnRjZFBaVmptQjZaMllWYWc3QQ?oc=5",
@@ -488,6 +779,44 @@
   "fetched": "2026-11-17",
   "tags": [
    "ボイスボット"
+  ]
+ },
+ {
+  "source": "テクノエッジ TechnoEdge",
+  "title": "生成AI搭載 顧客の声活用プラットフォーム 「見える化エンジン」、コンタクトセンター運用モニタリングツール「CenterEye」と連携開始",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBS0NaYTRmRUhFT1VmMFcybFRxVkpwaTBrQWI5Mkp1SS1FYmhDbF9sQ21FTFZHOUV3QnVDdHJwdnZ3T2JWU1VHaVBZZjRGaDEyOUZlS3BWR0FGc3pERF8yYVBBZTREdTl2eEU5SkRaS29rUQ?oc=5",
+  "date": "2026-11-11",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "生成AI・オペレーター支援",
+   "VoC(顧客の声)"
+  ]
+ },
+ {
+  "source": "PR TIMES",
+  "title": "Cresta、Kotoba Technologiesと連携日本語に強いKotobaのボイスAIで、日本のコンタクトセンターの音声AIを強化",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52VE1qanh0M0ZIeDJsWTVxbDhyRU0zVjNHWEtRcG5SYW5PQ1FnSkpCOEd0QVhwYWZtV2xzRzJyTEIxYlVCeFAyS0cwTWVRb2xlbkxDQnE4TGVUSjU4RWpjSjByR1dSd2pCYmc?oc=5",
+  "date": "2026-11-11",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": []
+ },
+ {
+  "source": "PR TIMES",
+  "title": "ベルシステム24、先進AI技術を活用し、ヒトとAIが協働するコンタクトセンターの実現を加速",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KLU1ZdzJYVl9TTzdJNXdwM1NUaU13LU5JaHVHd3QxSmxFekdwY1lFbmlmT0tVLWNSOVYwMXE0OFNNcGtHbHc4Qk8yLUtkRnVlM2ZGeXlUdjFWTmpLRHdCNzNyVWs5VzRSTXc?oc=5",
+  "date": "2026-11-11",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "ベルシステム24"
   ]
  },
  {
@@ -653,6 +982,33 @@
   ]
  },
  {
+  "source": "LIGARE（リガーレ）",
+  "title": "DmMiX、コールセンターのインバウンド業務を一気通貫で担うAIエージェント「shiftel」の提供を開始 有人運営のノウハウで人と同じレベルのオペレーションを実現",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VT0lVc3BaQmJ4YUJPTXMyS3cybkdiSkdoLTg4ajQ2UUgzazRuOHl4WDF1V3hSU0kwdWo2VmY1V1lOek5RaXZkWk55dk1KTEJhYzM4?oc=5",
+  "date": "2026-11-10",
+  "keywords": [
+   "コールセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "インバウンド・アウトバウンド",
+   "AIエージェント"
+  ]
+ },
+ {
+  "source": "PR TIMES",
+  "title": "埼玉県三芳町、「Graffer Call」自動音声応答（IVR）を3課目の税務課へ拡大 | 株式会社グラファーのプレスリリース",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zaXJfVWNKcVdHVThHc1h0UEdnazBoU3k2X3E4N3REdDkxeTRKNDJkZ0N6VDBFakhlUFo3a28yYmR4Rll0V1BMRlBGa2Zid3NLa3M5WVJJMkRoVnRvV0hNUU5MTnZldngycXc?oc=5",
+  "date": "2026-11-10",
+  "keywords": [
+   "IVR"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "IVR"
+  ]
+ },
+ {
   "source": "PR TIMES",
   "title": "緊急コンタクトセンター・訪問サポート」の提供を開始",
   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfOUdxcGxUMWppRXFQN0FnajNydGNzek9zNWVLSFJFVGRDTnBwWmN6OVNGMG9hTHowZkRiR3dkVUNqbU1tb2ZmS016NHp3OVR3YnlfejBqZ3djLXk4aU1SNmEyMFBGenVqTUE?oc=5",
@@ -738,6 +1094,19 @@
   "fetched": "2026-11-08",
   "tags": [
    "調査・白書・ランキング"
+  ]
+ },
+ {
+  "source": "レスポンス（Response.jp）",
+  "title": "SBI損保、生成AI搭載の通話リアルタイムテキスト化ツール「MSYS Omnis」をコンタクトセンターに本格導入",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QQndkQ05VbHo1dEpQS2Zpd0tqQXE0U2p6eF9kSnVBXzAzdU9ZNS1wOG1xSDB1Wl9RcFlCLVZSQVdUYXFtRE94d3FCaXZ6T2VzZ08zbEIwQ25xdnZxN0VN?oc=5",
+  "date": "2026-11-06",
+  "keywords": [
+   "コンタクトセンター"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "生成AI・オペレーター支援"
   ]
  },
  {
@@ -940,6 +1309,19 @@
   ]
  },
  {
+  "source": "ビジネス+IT",
+  "title": "セールスフォース、音声AIのCrestaを買収へ 連続買収の次は電話の問い合わせ対応へ",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92Skd3d2tDQkg5TkRVcmRGUW5vcHVLbGY2anNVVm1WMzlnNTdROTFPcV9zZjVjUmZvMXVBZXZleVJBQWF6cV9nUHhOQ01HUEdyZmxV?oc=5",
+  "date": "2026-11-03",
+  "keywords": [
+   "問い合わせ対応"
+  ],
+  "fetched": "2026-11-30",
+  "tags": [
+   "Salesforce"
+  ]
+ },
+ {
   "source": "grapee.jp",
   "title": "『カスハラ』から身を守るには？ 即効性のある対策を解説",
   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE55NXZmWkFBLWVucmVKNHpsS2xFVGN5VGh4N3YySzdSY2VIdVRsYlRsR2w1Nzh6bXluekFITEdn?oc=5",
@@ -951,6 +1333,17 @@
   "tags": [
    "カスタマーハラスメント"
   ]
+ },
+ {
+  "source": "online.bci.co.jp",
+  "title": "ベルーナ、電話応対コンクールで埼玉・千葉の両大会で優勝 優勝者2人が全国大会へ",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IY1k4M01CWmlmSHJjcHgzaGFLamxyMWZQLXFJZVBBcmFtM1NGdHJUQzlPZHVDLVVuek5FVWxxSWJubVBuSzRLMjJ2ejlSZlhGSFJLQzNicw?oc=5",
+  "date": "2026-11-02",
+  "keywords": [
+   "電話応対"
+  ],
+  "fetched": "2026-11-30",
+  "tags": []
  },
  {
   "source": "ITmedia",
